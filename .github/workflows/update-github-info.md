@@ -12,7 +12,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
-  model: claude-sonnet-4
+  model: claude-sonnet-5
 network:
   allowed:
     - github.blog
